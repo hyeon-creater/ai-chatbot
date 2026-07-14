@@ -79,10 +79,15 @@ if question:
 #[실행] 터미널에서 streamlit run 파일명.py
 
 #-------------------------------------------
-#[배포] 스트림릿으로 만든 웹앱을 배포 [streamlit은 기본적으로 html/css/js 로 변환해주는 기능]
+#[배포] 스트림릿으로 만든 웹앱을 배포 [streamlit은 기본적으로 html/css/js 로 변환해주는 기능은 없음]
 
 #Streamlit Community Cloud 배포
 #1) 프로젝트 GitHub에 업로드
 #2) Streamlit Cloud 접속 및 (GitHub계정) 로그인
 #3) [New app]버튼을 클릭 후 GitHub 저장소를 선택
 #4) 그러면 자동으로 배포됨(도메인 일부 수정 가능)
+
+# 외부모듈을 사용했다면 에러발생. streamlit cloud에는 module이 설치되어 있지 않기에..
+# 직접 설치는 안되고.. 특정 이름의 문서를 주면 이를 기반으로 자동 설치됨
+# 파이썬의 모듈목록을 저장해놓은 문서 requirements.txt를 만들고 안에 설치할 모듈목록 
+#github에 push...
